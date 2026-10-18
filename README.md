@@ -3,6 +3,10 @@
 > [!NOTE]
 > 1. 本仓库不使用教学文档内 IAR EW8051 + Z-Stack 的主流 CC2530 开发工具链，不保证能够在 IAR 环境内成功编译并烧录
 
+## LaTeX 报告模板
+
+[`EXP/report(template)/`](<EXP/report(template)/>) 内含 `cqutreportfonts.sty` 与 `template.tex`，克隆本仓库即可编译。
+
 ## 写在前面
 
 截至编辑时，本课程依然使用 CC2530 这个较老的芯片（8051 架构）以及配套的官方工具链。如果你使用 macOS，可惜的是这款芯片并没有像 STM32 那样在 Arm 生态上较为成熟的工具链，其工具链根本无法在 macOS（甚至虚拟机）上运行。
