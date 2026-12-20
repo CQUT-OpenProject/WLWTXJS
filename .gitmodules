@@ -1,0 +1,3 @@
+[submodule "tools/xzg-rs"]
+	path = tools/xzg-rs
+	url = https://github.com/CQUT-OpenProject/WLWTXJS_xzg-rs.git
