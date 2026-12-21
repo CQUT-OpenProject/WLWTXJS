@@ -10,7 +10,6 @@
 | --- | --- |
 | [`EXP/`](EXP/) | 实验一至五的源码与实验报告 PDF |
 | [`EXP/report(template)/`](<EXP/report(template)/>) | 实验报告 LaTeX 模板（`cqutreportfonts.sty` 与 `template.tex`） |
-| [`CCP/`](CCP/) | 综合课程设计报告 PDF 与 [LaTeX 报告模板](<CCP/report(template)/>) |
 | [`resources/`](resources/) | 阅读入口、硬件手册、基础实验、BasicRF 与 Z-Stack 教学资料 |
 | [`sdk/`](sdk/README.md) | 复用的 CC2530 HAL 与 TI Basic RF 源码（SDCC 适配） |
 | [`tools/xzg-rs/`](tools/xzg-rs/README.md) | Rust 编写的 CC2530 烧录工具 `xzg`（子模块） |
@@ -68,7 +67,7 @@ macOS 需要先安装 `libusb` 和 `pkg-config`。使用 `tools/xzg-rs/target/re
 
 ## 报告模板
 
-`EXP/report(template)/` 与 `CCP/report(template)/` 均可在各自目录运行 `tectonic template.tex` 编译，也可配合自带的 `.latexmkrc` 用 `latexmk` 调用 `xelatex` 编译。
+`EXP/report(template)/` 可直接运行 `tectonic template.tex` 编译。
 
 > [!NOTE]
 > - BasicRF 源码也与 IAR 生态绑定，使用 SDCC 无法直接编译。
